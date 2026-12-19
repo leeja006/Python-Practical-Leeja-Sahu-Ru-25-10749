@@ -1,0 +1,5 @@
+Lines: 24
+Words: 147
+Characters: 1174
+Levels: {'WARNING': 7, 'ERROR': 10, 'INFO': 7}
+Top 5 Words: [('2026-12-20', 24), ('error', 10), ('warning', 7), ('info', 7), ('cache', 3)]

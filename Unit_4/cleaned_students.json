@@ -1,0 +1,67 @@
+{
+  "threshold": 80,
+  "stats": {
+    "CSE": {
+      "count": 4,
+      "min": 65,
+      "max": 88,
+      "mean": 77.75
+    },
+    "ECE": {
+      "count": 3,
+      "min": 69,
+      "max": 95,
+      "mean": 85.33
+    },
+    "IT": {
+      "count": 3,
+      "min": 78,
+      "max": 91,
+      "mean": 83.33
+    }
+  },
+  "records": [
+    {
+      "ID": "S01",
+      "Name": "Aarav",
+      "Branch": "CSE",
+      "Score": 88,
+      "Status": "Active"
+    },
+    {
+      "ID": "S02",
+      "Name": "Diya",
+      "Branch": "ECE",
+      "Score": 92,
+      "Status": "Active"
+    },
+    {
+      "ID": "S04",
+      "Name": "Meera",
+      "Branch": "IT",
+      "Score": 81,
+      "Status": "Active"
+    },
+    {
+      "ID": "S06",
+      "Name": "Ananya",
+      "Branch": "ECE",
+      "Score": 95,
+      "Status": "Active"
+    },
+    {
+      "ID": "S08",
+      "Name": "Pooja",
+      "Branch": "CSE",
+      "Score": 84,
+      "Status": "Active"
+    },
+    {
+      "ID": "S10",
+      "Name": "Tara",
+      "Branch": "IT",
+      "Score": 91,
+      "Status": "Active"
+    }
+  ]
+}
